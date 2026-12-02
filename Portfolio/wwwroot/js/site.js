@@ -265,7 +265,6 @@
             data.append("name", document.getElementById("name").value);
             data.append("email", document.getElementById("email").value);
             data.append("phone", document.getElementById("phone").value);
-            data.append("subject", document.getElementById("subject").value);
             data.append("message", document.getElementById("message").value);
 
             try {
